@@ -1,6 +1,11 @@
 
 
 👩‍💼 Employee Attrition Prediction App
+🧪 Development Process
+This project was initially developed and tested using Google Colab.  
+After successful experimentation, it was migrated to a local environment using VS Code for better deployment and integration.  
+
+🔗 Colab Notebook:https://colab.research.google.com/drive/1NrAUbZNXuDT_nf0xTsCIFESZQ-uUHoeD?usp=sharing
 
 🔗 Live App:https://employee-attrition-app-zbaho9mycxgrytr3crcbpx.streamlit.app/
 
